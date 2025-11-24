@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Moda | Fashion for Every Mood</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="announcement">
+      <div class="container">
+        <span>Free shipping on orders above ₹799</span>
+        <span class="pill">Sale ends in <strong id="sale-timer">08:32</strong></span>
+        <span>COD + 15 day returns available</span>
+      </div>
+    </header>
+
+    <header class="site-header" id="site-header">
+      <div class="container">
+        <div class="logo">Pulse<span>Moda</span></div>
+        <nav class="primary-nav" id="primary-nav">
+          <a href="#collections">Women</a>
+          <a href="#collections">Men</a>
+          <a href="#collections">Kids</a>
+          <a href="#studio">Studio</a>
+          <a href="#beauty">Beauty</a>
+          <a href="#offers">Offers</a>
+        </nav>
+        <div class="header-actions">
+          <label class="search">
+            <input type="text" placeholder="Search for brands & trends" id="search-input" />
+            <span class="search-icon">⌕</span>
+            <ul class="search-popover" id="search-popover"></ul>
+          </label>
+          <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist">
+            ♥
+            <span class="badge" id="wishlist-count">2</span>
+          </button>
+          <button class="icon-btn" aria-label="Bag">🛍</button>
+          <button class="icon-btn" id="menu-toggle" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">#PulsePicks</p>
+          <h1>Fashion that mirrors every mood & moment</h1>
+          <p>
+            Discover curated edits, limited drops, and studio stories inspired by global runways.
+            Shop 4000+ brands with pulse-tracking personalization.
+          </p>
+          <div class="cta-group">
+            <button class="btn primary">Shop Women</button>
+            <button class="btn ghost">Explore Studio</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>2M+</strong>
+              <span>Weekly shoppers</span>
+            </div>
+            <div>
+              <strong>4.8★</strong>
+              <span>App rating</span>
+            </div>
+            <div>
+              <strong>48h</strong>
+              <span>Express delivery</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card primary">
+            <p>Studio Capsule 07</p>
+            <h3>Neo Noir Festive</h3>
+            <span>Live now</span>
+          </div>
+          <div class="hero-card secondary">
+            <p>Flash Drop</p>
+            <h3>Monsoon Athleisure</h3>
+            <span>Starts 6 PM</span>
+          </div>
+          <div class="floating-badge">New season · Vegan leather</div>
+        </div>
+      </section>
+
+      <section class="category-chips container reveal">
+        <button class="chip active">Women</button>
+        <button class="chip">Men</button>
+        <button class="chip">Kids</button>
+        <button class="chip">Beauty</button>
+        <button class="chip">Home</button>
+        <button class="chip">Studio</button>
+      </section>
+
+      <section class="carousel-block reveal" id="drops">
+        <div class="container carousel-header">
+          <div>
+            <p class="eyebrow">Trending now</p>
+            <h2>Curated drops</h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="icon-btn" data-carousel="prev">←</button>
+            <button class="icon-btn" data-carousel="next">→</button>
+          </div>
+        </div>
+        <div class="carousel-track" id="drop-carousel">
+          <article class="drop-card">
+            <img src="https://images.unsplash.com/photo-1490111718993-d98654ce6cf7?auto=format&fit=crop&w=600&q=80" alt="Neo-minimal" />
+            <div>
+              <p>Neo-minimal forms</p>
+              <h3>Workday reset</h3>
+              <span>UPTO 50% OFF</span>
+            </div>
+          </article>
+          <article class="drop-card">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Athflow" />
+            <div>
+              <p>Easy athflow</p>
+              <h3>Cloud jog sets</h3>
+              <span>LIMITED STOCK</span>
+            </div>
+          </article>
+          <article class="drop-card">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80" alt="Beauty" />
+            <div>
+              <p>Glass skin lab</p>
+              <h3>Beauty edit 2.0</h3>
+              <span>NEW ARRIVALS</span>
+            </div>
+          </article>
+          <article class="drop-card">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="Footwear" />
+            <div>
+              <p>Statement footwear</p>
+              <h3>Neon flare</h3>
+              <span>BUY 2 GET 1</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-grid container reveal" id="collections">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Just dropped</p>
+            <h2>Top picks for you</h2>
+          </div>
+          <button class="btn ghost">View all</button>
+        </div>
+        <div class="grid">
+          <!-- Product cards inserted via JS -->
+        </div>
+      </section>
+
+      <section class="brand-marquee reveal" id="beauty">
+        <div class="marquee-track">
+          <span>H&M</span>
+          <span>Zara</span>
+          <span>Levi’s</span>
+          <span>Nike</span>
+          <span>Puma</span>
+          <span>Sephora</span>
+          <span>MAC</span>
+          <span>Adidas</span>
+        </div>
+      </section>
+
+      <section class="studio-stories container reveal" id="studio">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Studio Stories</p>
+            <h2>Editorial selects</h2>
+          </div>
+          <button class="btn primary">Shop studio</button>
+        </div>
+        <div class="stories-grid">
+          <article class="story-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Lookbook" />
+            <div class="story-overlay">
+              <p>Lookbook 09</p>
+              <h3>Velvet midnight</h3>
+              <button class="btn ghost-light">Shop the look</button>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=800&q=80" alt="Athletic" />
+            <div class="story-overlay">
+              <p>Studio Run Club</p>
+              <h3>Pace layers</h3>
+              <button class="btn ghost-light">Shop now</button>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Accessories" />
+            <div class="story-overlay">
+              <p>Accessory edit</p>
+              <h3>Chrome pop</h3>
+              <button class="btn ghost-light">Discover</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials container reveal">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Community voice</p>
+            <h2>Real pulses</h2>
+          </div>
+        </div>
+        <div class="testimonial-slider" id="testimonial-slider">
+          <article>
+            <p>
+              “PulseModa nails occasion dressing. The Studio edits tell me exactly what to pair, and delivery is crazy fast.”
+            </p>
+            <h4>Aditi Sharma</h4>
+            <span>Verified plus member</span>
+          </article>
+          <article>
+            <p>
+              “Wishlist syncs across devices and the bag reminders saved my festive haul. Loving the personalized drops.”
+            </p>
+            <h4>Rohan Kapur</h4>
+            <span>Elite member</span>
+          </article>
+          <article>
+            <p>
+              “Beauty section feels like a lab. Ingredient filters + genuine reviews make discovery seamless.”
+            </p>
+            <h4>Megha Rao</h4>
+            <span>Beauty insider</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter reveal" id="offers">
+        <div class="container">
+          <div>
+            <h2>Get early access & app-only drops</h2>
+            <p>Join 5M+ insiders for on-time notifications, fit passes, and studio invites.</p>
+          </div>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="btn primary" type="submit">Notify me</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo">Pulse<span>Moda</span></div>
+          <p>Fashion tech crafted in Bengaluru. Delivering curation with conscience.</p>
+          <div class="store-badges">
+            <button>App Store</button>
+            <button>Play Store</button>
+          </div>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <a href="#">Women</a>
+          <a href="#">Men</a>
+          <a href="#">Kids</a>
+          <a href="#">Home</a>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <a href="#">Track order</a>
+          <a href="#">Returns</a>
+          <a href="#">Support</a>
+          <a href="#">Shipping</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">CSR</a>
+          <a href="#">Affiliates</a>
+        </div>
+      </div>
+      <p class="copy">© 2025 PulseModa Labs • Crafted for the Myntra-inspired brief</p>
+    </footer>
+
+    <button class="scroll-top" id="scroll-top">↑</button>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
+
